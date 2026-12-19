@@ -304,7 +304,7 @@ Ustanovenie je obsahovo zhodné s § 43, vzťahuje sa však na rok 2021: výkony
 
 > V roku 2022 sa na základe verejného zdravotného poistenia plne uhrádzajú zdravotné výkony v základnom prevedení poskytnuté pri liečbe zubného kazu aj v prípade, ak poistenec neabsolvoval v roku 2021 preventívnu zubno-lekársku prehliadku.
 
-Ustanovenie predlžuje režim § 43a o ďalší rok: v roku 2022 sa výkony v základnom prevedení pri liečbe zubného kazu hradili plne aj poistencom, ktorí neabsolvovali preventívnu zubno-lekársku prehliadku v roku 2021. Podmienka podľa § 3 ods. 5 sa tak opätovne neuplatnila. Od roku 2023 platí podmienka preventívnej prehliadky v plnom rozsahu; ustanovenie je časovo vyčerpané.
+Ustanovenie predlžuje režim § 43a o ďalší rok: v roku 2022 sa výkony v základnom prevedení pri liečbe zubného kazu hradili plne aj poistencom, ktorí neabsolvovali preventívnu zubno-lekársku prehliadku v roku 2021. Podmienka podľa § 3 ods. 5 sa tak opätovne neuplatnila. Od roku 2023 platí podmienka preventívnej prehliadky v plnom rozsahu; ustanovenie je časovo vyčerpané. Pre poskytovateľov z neho vyplýva, že pri ošetreniach zubného kazu v roku 2022 nemohli požadovať úhradu odôvodnenú chýbajúcou preventívnou prehliadkou z roku 2021; prípadné spory o takéto úhrady treba posudzovať podľa § 43b v spojení s § 44 ods. 1.
 
 ### § 44
 
