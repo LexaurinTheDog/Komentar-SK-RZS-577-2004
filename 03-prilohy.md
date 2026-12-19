@@ -27,7 +27,7 @@ Smernica sa v zákone premieta predovšetkým do § 3 ods. 15, podľa ktorého s
 > Kompletný novorodenecký skríning |
 > Reskríning |
 
-Príloha č. 1a (v prehľade jednotiek vedená ako druhá príloha v poradí) konkretizuje novorodenecký skríning, ktorého plnú úhradu ustanovuje § 2a. Má rovnakú štruktúru ako príloha č. 2: obsah, vykonávateľ, okruh, periodicita a zoznam výkonov.
+Príloha č. 1a konkretizuje novorodenecký skríning, ktorého plnú úhradu ustanovuje § 2a. Má rovnakú štruktúru ako príloha č. 2: obsah, vykonávateľ, okruh, periodicita a zoznam výkonov.
 
 Časť „Obsah“ vymedzuje skríning ako odber vzorky suchej kvapky krvi na zistenie vymenovaných ochorení – kongenitálnej hypotyreózy, kongenitálnej adrenálnej hyperplázie, cystickej fibrózy, skupiny dedičných metabolických porúch (fenylketonúria, hyperfenylalaninémia, leucinóza, poruchy oxidácie mastných kyselín, glutárová acidúria typ I a izovalérová acidémia), spinálnej muskulárnej atrofie a ťažkej primárnej imunodeficiencie. Zdravotnícke zariadenie zabezpečí doručenie vzorky do Skríningového centra novorodencov SR v Detskej fakultnej nemocnici s poliklinikou Banská Bystrica. Výpočet ochorení je uzavretý – úhrada podľa § 2a sa vzťahuje na skríning v tomto rozsahu.
 
